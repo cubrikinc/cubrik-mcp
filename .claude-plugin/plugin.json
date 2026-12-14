@@ -1,15 +1,11 @@
 {
   "name": "cubrik",
-  "displayName": "cubrik",
   "description": "cubrik for Claude: backtest trading ideas on historical candles, read your cubrik portfolio, results and Analytics, browse the Library's ready-made agents, and run agents that watch markets and alert you. This version places no orders, prepares none and moves no money: trading is done in cubrik itself. An agent's runs use your cubrik credits and stop when they are used up; nothing is bought or charged on its own. Seven skills included.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": {
-    "name": "cubrik",
-    "email": "help@cubrik.ai"
+    "name": "cubrik"
   },
   "homepage": "https://cubrik.ai/en/mcp",
-  "documentationUrl": "https://cubrik.ai/en/mcp",
-  "supportUrl": "https://cubrik.ai/en/contact",
   "privacyPolicyUrl": "https://cubrik.ai/en/legal/privacy",
   "repository": "https://github.com/cubrikinc/cubrik-mcp",
   "license": "MIT",
@@ -20,6 +16,5 @@
     "analytics",
     "ai-agents",
     "mcp"
-  ],
-  "mcpServers": "./.mcp.json"
+  ]
 }

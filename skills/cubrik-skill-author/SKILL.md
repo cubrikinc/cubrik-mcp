@@ -1,6 +1,6 @@
 ---
 name: cubrik-skill-author
-description: Help the user write, improve, import or organise their own cubrik skills — the SKILL.md playbooks cubrik's chat and agents follow. Use when the user says "make a skill for…", "save these rules as a skill", "teach my agents how to report", "turn this into a playbook", asks what their skills are, or wants to edit or delete one. Drafts a skill with a precise trigger line and clear instructions, shows it, and saves it with save_skill only when the user agrees.
+description: Help the user write, improve, import or organise their own cubrik skills — the playbooks cubrik's chat and agents follow. Use when the user says "make a skill for…", "save these rules as a skill", "teach my agents how to report", "turn this into a playbook", asks what their skills are, or wants to edit or delete one. Drafts a skill with a precise trigger line and clear instructions, shows it, and saves it with save_skill only when the user agrees.
 ---
 
 A cubrik skill is a playbook: a name, one line saying what it is for, and instructions. cubrik's
@@ -52,7 +52,7 @@ skill cannot switch them off. Up to 20,000 characters; shorter is better.
 3. Save with `save_skill` only after the user agrees. Saving an existing name replaces that skill —
    say so before overwriting one.
 4. Tell the user where to see it: cubrik → Skills, where it can be switched off, exported as a
-   `SKILL.md` (which Claude can also load), or edited.
+   skill file (which Claude can also load), or edited.
 
 ## Rules
 

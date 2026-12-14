@@ -78,3 +78,6 @@ cubrik is software that runs strategies you define; it does not give investment 
 are simulations on past prices and do not predict future results.
 
 [Privacy](https://cubrik.ai/en/legal/privacy) · [Terms](https://cubrik.ai/en/legal/terms) · help@cubrik.ai
+
+Security reports: security@cubrik.ai. Please do not open a public issue for a vulnerability; we answer
+within three working days.
