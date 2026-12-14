@@ -4,26 +4,24 @@
     "name": "cubrikinc"
   },
   "metadata": {
-    "description": "cubrik MCP — AI trading agents, backtests, portfolio and brokers for Claude",
-    "version": "1.1.0"
+    "description": "cubrik MCP for Claude — backtests, portfolio, Analytics and agents that watch markets; no orders",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "cubrik",
       "source": "./",
-      "description": "cubrik for your AI app: create, test and run AI trading agents, backtest ideas on historical candles, read your portfolio, results and Analytics, copy ready-made agents from the Library, and trade on the brokers you connected to cubrik. Eight skills included. No tool moves money in or out of an account.",
-      "version": "1.1.0",
+      "description": "cubrik for Claude: backtest trading ideas on historical candles, read your cubrik portfolio, results and Analytics, browse the Library's ready-made agents, and run agents that watch markets and alert you. This version places no orders, prepares none and moves no money: trading is done in cubrik itself. An agent's runs use your cubrik credits and stop when they are used up; nothing is bought or charged on its own. Seven skills included.",
+      "version": "1.2.0",
       "author": {
         "name": "cubrikinc"
       },
       "keywords": [
-        "trading",
-        "ai-agents",
         "backtesting",
+        "market-alerts",
         "portfolio",
-        "crypto",
-        "forex",
-        "brokers",
+        "analytics",
+        "ai-agents",
         "mcp"
       ],
       "category": "finance"

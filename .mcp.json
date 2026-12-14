@@ -2,7 +2,7 @@
   "mcpServers": {
     "cubrik": {
       "type": "http",
-      "url": "https://mcp.cubrik.ai/mcp"
+      "url": "https://mcp.cubrik.ai/claude/mcp"
     }
   }
 }

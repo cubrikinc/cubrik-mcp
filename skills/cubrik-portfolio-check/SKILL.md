@@ -48,7 +48,6 @@ its run summary). An agent that failed or skipped (no credits, no broker) gets a
 - No advice: "no stop on this position" is a fact; "set a stop at 2,350" is advice — do not.
 - If the user wants to act, this check does not do it by itself. Pausing is the safe direction:
   `pause_agent` / `pause_all_agents` on the user's request, naming what was paused (positions stay
-  open). Closing a position, setting or moving a stop or target goes through the skill
-  `cubrik-trading`, which shows the exact change in one line and calls the platform's tool only
-  after the user's yes to it. Anything else on an agent (start, change, run now) goes through the
-  skill `cubrik-agent-builder`, with the same summary and yes first.
+  open). This version places, changes and closes no orders: closing a position or setting a stop or
+  target is done in cubrik or on the platform itself — say so. An agent that watches is started or
+  changed through the skill `cubrik-agent-builder`, with a summary and the user's yes first.

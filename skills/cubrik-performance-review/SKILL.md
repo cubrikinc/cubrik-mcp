@@ -1,6 +1,6 @@
 ---
 name: cubrik-performance-review
-description: Review how the user's trading and agents are doing with cubrik's Analytics, and act on its advice. Use when the user asks "how am I doing", "which agent is losing money", "weekly review", "why am I down this month", "what should I change", or asks about win rate, profit factor, drawdown or results by session, day or holding time. Reads results, the Analytics report and the per-agent advice, explains them with numbers, and applies a piece of advice only when the user says so.
+description: Review how the user's trading and agents are doing with cubrik's Analytics, and explain its advice. Use when the user asks "how am I doing", "which agent is losing money", "weekly review", "why am I down this month", "what should I change", or asks about win rate, profit factor, drawdown or results by session, day or holding time. Reads results, the Analytics report and the per-agent advice, and explains them with numbers; advice is applied in cubrik.
 ---
 
 A review answers: what was made or lost, where it came from, and what the record suggests changing.
@@ -36,18 +36,13 @@ what it says.
 3. **The advice**, in the order cubrik gives it (largest effect first): what to change, for which
    agent, the evidence in one line ("10 of 47 trades in New York, 2 won: −2,140 USDT"), and what it
    would have added this period.
-4. Ask whether to apply any of it.
-
-Apply only what the user chooses. Before each `apply_advice` (`advice_id` from `get_advice`, same
-`account` and `period`), say which agent it changes and the rule it writes, which applies from that
-agent's next run (a run that may trade), and call it only after the user's yes. Then say which
-agent changed.
-In apps that show cubrik's screens the Analytics card has an Apply button per piece of advice.
+4. Say where it is applied: advice changes an agent that trades, so this version does not apply
+   it. It is applied in cubrik, on the Analytics page (Apply to agent).
 
 ## Rules
 
 - The advice describes the past. Say "would have added", never "will make".
 - Small samples: under ~20 trades in a row of the breakdown is weak evidence; say so.
-- Never apply advice the user did not pick, and never change an agent's instruction to "fix" a
-  result without being asked — offer it instead.
+- Never change an agent's instruction to "fix" a result; say what the advice is and where it is
+  applied.
 - Amounts are in the account's currency; keep the sign and the currency on every figure.
